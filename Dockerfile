@@ -6,7 +6,6 @@ COPY package*.json ./
 RUN if [ -f package-lock.json ]; then npm ci; else npm install; fi
 COPY . .
 RUN npm run build
-RUN npm run dev
 
 # Laravel PHP + Apache
 FROM php:8.3-apache
